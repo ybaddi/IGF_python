@@ -1,5 +1,5 @@
 id_operation,date_operation,heure,entite,id_beneficiaire,montant,mode_paiement,nature_depense
-SA0000,30/01/2026,8,COMMUNE-A,B0214,19373.71,Chèque,Fournitures
+SA0000,31/02/2026,8,COMMUNE-A,B0214,19373.71,Chèque,Fournitures
 SA0001,20/01/2026,7,COMMUNE-B,B0482,43182.5,Chèque,Prestations
 SA0002,22/01/2026,12,COMMUNE-A,B0566,13364.26,Virement,Déplacement
 SA0003,28/01/2026,13,MIN-EQUIP,B0151,107122.72,Virement,Travaux
